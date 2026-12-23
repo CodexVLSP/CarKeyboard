@@ -22,7 +22,8 @@ Repo: CodexVLSP/CarKeyboard (public)
 - Version 1.4.0 (9) in Info.plist; latest release tag v1.4.2 (2026-04-25), built by GitHub Actions, not signed or notarized
 - Full-screen keyboard with preview strip, edge tab, menu bar icon, cursor toggle
 - Starts at login by itself: `SMAppService.mainApp.register()` in `AppDelegate` (no LaunchAgent needed)
-- Tests: `swift test` checks `KeyLayout` against `KeySimulator` (added 2026-12-23). They post no key events
+- Tests: `swift test` checks `KeyLayout` against `KeySimulator` (added 2026-12-23). They post no key events. Not compiled yet when written: run them on a Mac
+- The GitHub workflow `Build & Release` is switched off (disabled_manually). Do not turn it on without asking
 - This repo is public. Keep private notes, account names and links to private repos out of it
 
 ## Next Steps / Known Issues

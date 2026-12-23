@@ -62,4 +62,4 @@ The tests check the two tables the keyboard is built from: every key that is dra
 | `CursorManager.swift` | Hiding the mouse pointer |
 | `AppDelegate.swift` | Start-up, menu bar icon, show and hide |
 
-A tag `v*` on `main` builds a universal binary on GitHub Actions and publishes it as a release.
+`.github/workflows/build.yml` builds a universal binary and publishes it as a release when a tag `v*` is pushed. The workflow is switched off on GitHub at the moment, so nothing is built until it is turned on again.
