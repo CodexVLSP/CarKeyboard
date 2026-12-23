@@ -13,5 +13,10 @@ let package = Package(
                 .linkedFramework("Carbon"),
             ]
         ),
+        .testTarget(
+            name: "FloatingKeyboardTests",
+            dependencies: ["FloatingKeyboard"],
+            path: "Tests/FloatingKeyboardTests"
+        ),
     ]
 )
