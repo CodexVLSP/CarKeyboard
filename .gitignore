@@ -5,3 +5,12 @@ xcuserdata/
 DerivedData/
 .swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
 .netrc
+
+# Hemligheter: aldrig i Git
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
