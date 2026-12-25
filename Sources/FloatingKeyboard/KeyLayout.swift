@@ -84,6 +84,7 @@ struct KeyLayout {
             KeyDef("]", keyName: "rightbracket", shift: "}"),
             KeyDef("\\", keyName: "backslash", shift: "|"),
             KeyDef("/", keyName: "slash", shift: "?"),
+            KeyDef(";", keyName: "semicolon", shift: ":"),
             KeyDef("'", keyName: "quote", shift: "\""),
             KeyDef("=", keyName: "equal", shift: "+"),
         ],
